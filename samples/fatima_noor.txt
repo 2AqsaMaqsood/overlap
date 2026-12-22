@@ -1,0 +1,9 @@
+Assignment 2: Explain why software testing matters in modern software development.
+
+Modern applications change every week, and every change is a chance to break something that used to work. Testing gives developers the confidence to keep improving a system without being afraid of it.
+
+At the lowest level, automated checks exercise individual functions. At the highest level, system testing treats the whole product as a black box and walks through the journeys a customer would take, such as signing up, paying and cancelling.
+
+Consider an online fee portal that rounds late charges differently in the billing module and in the receipt module. Each module passes its own unit tests, yet students receive receipts that do not match their payments. An integration test comparing both totals would have caught the problem in minutes.
+
+I think the biggest benefit is cultural. When a build turns red, the whole team notices and fixes it together, so quality stops being one person's job.

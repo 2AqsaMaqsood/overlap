@@ -1,0 +1,9 @@
+.git
+.github
+tests
+ci
+__pycache__
+*.pyc
+.coverage
+perf-history.json
+image.tar.gz

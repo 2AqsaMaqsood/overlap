@@ -1,0 +1,9 @@
+Assignment 2: Explain why software testing matters in modern software development.
+
+Testing is how a team gathers evidence that software does what people need. It cannot prove that no defects remain, but it can show where the risk is high enough to deserve attention.
+
+Two levels are especially useful. Acceptance testing asks the client to confirm that the delivered features solve the original problem. Regression testing repeats earlier checks after a change so that old defects do not quietly return.
+
+A realistic example is a clinic booking app that stores appointment times without a time zone. Everything looks correct in the office, but a patient travelling abroad is shown the wrong hour and misses the visit. A test case with two different time zones would expose this early.
+
+Good testing is therefore less about finding every bug and more about choosing the failures we cannot afford.

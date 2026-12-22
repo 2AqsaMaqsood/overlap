@@ -1,0 +1,9 @@
+Assignment 2: Explain why software testing matters in modern software development.
+
+Whenever people depend on a program for money, health or travel, its mistakes become their mistakes. That is the simplest argument for testing: it protects the person on the other side of the screen.
+
+Performance testing measures how the system behaves when many users arrive together, while security testing looks for ways an attacker could read or change data that should be private.
+
+Imagine a university result system that works perfectly during development with ten accounts. On result day eight thousand students log in during the same five minutes and the server stops responding. A load test run a month earlier would have revealed the weak database query behind the crash.
+
+Testing takes effort, but public failure costs trust, and trust is much harder to rebuild than code.

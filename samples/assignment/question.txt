@@ -1,0 +1,1 @@
+Assignment 2: Explain why software testing matters in modern software development. Discuss at least two levels of testing and give one real or realistic example of a failure that testing could have prevented.

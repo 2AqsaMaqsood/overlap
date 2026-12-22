@@ -1,0 +1,9 @@
+Assignment 2: Explain why software testing matters in modern software development.
+
+In my view a program is only finished when someone has tried hard to break it. Developers naturally follow the happy path, so a second pair of eyes finds the strange inputs and impatient double clicks.
+
+Unit testing checks one function or class in isolation. Because the scope is so narrow, a failing unit test points almost directly at the broken line. Integration testing checks that separate modules agree with each other about data formats, timing and error handling.
+
+For example, a library system may accept a return date earlier than the issue date and then calculate a negative fine. Boundary value tests on the date fields would stop this before release.
+
+Manual exploration and automation are partners here. One discovers new problems and the other makes sure they stay fixed.

@@ -1,0 +1,13 @@
+services:
+  overlap:
+    image: ${OVERLAP_IMAGE:-overlap:local}
+    build: .
+    container_name: overlap
+    ports:
+      - "127.0.0.1:8000:8000"   # this computer only
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 512m
+    restart: unless-stopped

@@ -1,0 +1,9 @@
+Assignment 2: Explain why software testing matters in modern software development.
+
+Software testing is the practice of running a program with the intention of finding faults before actual users find them. A team that skips testing is not saving time. It is only moving the cost to a later and far more expensive stage, where a small mistake can disturb thousands of people at once.
+
+Unit testing checks one function or class in isolation. Because the scope is so narrow, a failing unit test points almost directly at the broken line. Integration testing checks that separate modules agree with each other about data formats, timing and error handling.
+
+Consider an online fee portal that rounds late charges differently in the billing module and in the receipt module. Each module passes its own unit tests, yet students receive receipts that do not match their payments. An integration test comparing both totals would have caught the problem quickly.
+
+So testing should be planned from the first sprint and treated as part of building the feature, not as a separate task left for the end.
